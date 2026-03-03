@@ -72,6 +72,8 @@
 #include <csignal>
 #include <sstream>
 
+#include <LLVMSPIRVLib.h>
+
 LLD_HAS_DRIVER(elf)
 
 using namespace llvm;
