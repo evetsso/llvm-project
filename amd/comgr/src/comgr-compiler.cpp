@@ -692,7 +692,7 @@ amd_comgr_status_t executeLLVMLink(ArrayRef<const char *> Args,
   return AMD_COMGR_STATUS_SUCCESS;
 }
 
-#ifdef COMGR_SPIRV_TRANSLATOR_AVAILABLE
+#ifndef COMGR_DISABLE_SPIRV
 namespace {
 
 // Map "SPV_…" extension name → SPIRV::ExtensionID using the x-macro shipped
